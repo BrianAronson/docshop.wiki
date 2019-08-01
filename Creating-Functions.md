@@ -1,0 +1,1 @@
+Creating R functions might be beyond the scope of this wiki, but see [this tutorial](https://swcarpentry.github.io/r-novice-inflammation/02-func-R/) if you are interested to learn more.
